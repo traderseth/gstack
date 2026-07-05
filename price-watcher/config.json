@@ -1,0 +1,10 @@
+{
+  "screenshot_dir": "screenshots",
+  "items": [
+    {
+      "name": "example-item",
+      "goat_url": "https://www.goat.com/sneakers/REPLACE-ME",
+      "stockx_url": "https://stockx.com/REPLACE-ME"
+    }
+  ]
+}
