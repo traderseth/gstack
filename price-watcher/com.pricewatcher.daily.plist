@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.pricewatcher.daily</string>
+
+	<!-- Update both paths below: `which python3` for the interpreter that has
+	     playwright installed, and the absolute path to this directory. -->
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/python3</string>
+		<string>/Users/REPLACE_ME/price-watcher/capture.py</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/REPLACE_ME/price-watcher</string>
+
+	<!-- Once daily at 10:15am. Pick an hour the machine is usually awake. -->
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>10</integer>
+		<key>Minute</key>
+		<integer>15</integer>
+	</dict>
+
+	<!-- Headed browser needs the GUI session; don't run pre-login. -->
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+
+	<key>RunAtLoad</key>
+	<false/>
+
+	<key>StandardOutPath</key>
+	<string>/Users/REPLACE_ME/price-watcher/launchd.log</string>
+	<key>StandardErrPath</key>
+	<string>/Users/REPLACE_ME/price-watcher/launchd.err.log</string>
+</dict>
+</plist>
